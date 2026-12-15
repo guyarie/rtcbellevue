@@ -11,6 +11,7 @@ import { glob } from 'astro/loaders';
 export const SERVICES = [
   'individual-therapy',
   'couples-therapy',
+  'ketamine-assisted-therapy',
   'family-therapy',
   'parent-coaching',
   'group-therapy',
