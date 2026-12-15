@@ -26,6 +26,9 @@ intro: |
 buttons:
   - label: Email Karen
     url: mailto:karen@newmindtherapy.com
+  - label: Visit New Mind Therapy
+    url: https://www.newmindtherapy.com/
+    style: secondary
 hours: In-person appointments on Fridays beginning in January 2027.
 fees: |
   **Couples:** The program includes four 90-minute couples’ sessions in person in Bellevue. Between joint sessions, each partner meets with Karen individually to share their perspective and help guide the work you do together. These meetings are included in the private-pay couples’ program.
