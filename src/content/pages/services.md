@@ -48,6 +48,11 @@ sections:
         button:
           label: "Learn More"
           url: "/med-management"
+      - title: "Ketamine-Assisted Therapy"
+        body: "Individual ketamine-assisted therapy is available in person on Fridays beginning in January 2027."
+        button:
+          label: "Learn More"
+          url: "/ketamine-assisted-therapy"
     buttons:
       - label: "Let's get started"
         url: "/contact-us"
