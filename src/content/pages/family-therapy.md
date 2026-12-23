@@ -34,7 +34,7 @@ sections:
   - theme: "light"
     heading: "Family Therapy Near Bellevue and Across Washington"
     body: |
-      Our practice is located in **Bellevue, WA**, and welcomes families from **Redmond, Kirkland, Sammamish, Mercer Island**, and nearby Eastside communities. In-person family therapy in Bellevue and telehealth sessions for clients in Washington are available depending on the clinician.
+      Our practice is located in **Bellevue, WA**, and welcomes families from **Redmond, Kirkland, Sammamish, Mercer Island, Renton, and Issaquah**, and nearby communities. In-person family therapy in Bellevue and telehealth sessions for clients in Washington are available depending on the clinician.
 
       Browse our [Bellevue family therapists](/family-therapists) to learn about each provider's approach, the ages they work with, and their current availability. You can also [contact our team](/contact-us) for help finding a therapist who may be a good fit.
   - theme: "bright"
