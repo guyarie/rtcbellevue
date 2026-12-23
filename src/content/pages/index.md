@@ -55,9 +55,9 @@ sections:
       - title: "Family Therapy"
         image: "../../assets/images/rtc-family-therapy-revised-440x229.png"
         image_alt: "Two parents, a teenager, and a young adult talk with a family therapist."
-        body: "Family therapy focuses on understanding each other’s perspectives and emotional needs by improving communication, address and reduce conflicts, heal from transition or trauma and build healthier boundaries and roles."
+        body: "Family therapy in Bellevue helps family members improve communication, navigate conflict and life transitions, and strengthen relationships. Meet our family therapists and explore in-person or telehealth options."
         button:
-          label: "Learn More"
+          label: "Explore Family Therapy"
           url: "/family-therapy"
       - title: "Parent Coaching and Family Consulting"
         image: "../../assets/images/rtc-parent-coaching-440x229.png"
