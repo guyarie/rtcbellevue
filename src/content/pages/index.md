@@ -1,6 +1,6 @@
 ---
 title: "Relational Therapy Collective | Therapists in Bellevue, WA"
-description: "Relational Therapy Collective is a diverse group of licensed therapists in Bellevue, WA offering individual therapy, couples counseling, family therapy, EMDR, group therapy, and psychiatric medication management. Serving the Eastside including Redmond, Kirkland, Sammamish, and Mercer Island. Multilingual services available in English, Hebrew, Tagalog, Spanish, and more."
+description: "Relational Therapy Collective is a diverse group of licensed therapists in Bellevue, WA offering individual therapy, couples counseling, family therapy, EMDR, group therapy, and psychiatric medication management. Serving Bellevue and nearby communities including Redmond, Kirkland, Sammamish, Mercer Island, Renton, and Issaquah. Multilingual services available in English, Hebrew, Tagalog, Spanish, and more."
 sections:
   - theme: "light"
     layout: "hero"
@@ -55,9 +55,9 @@ sections:
       - title: "Family Therapy"
         image: "../../assets/images/rtc-family-therapy-revised-440x229.png"
         image_alt: "Two parents, a teenager, and a young adult talk with a family therapist."
-        body: "Family therapy focuses on understanding each other’s perspectives and emotional needs by improving communication, address and reduce conflicts, heal from transition or trauma and build healthier boundaries and roles."
+        body: "Family therapy in Bellevue helps family members improve communication, navigate conflict and life transitions, and strengthen relationships. Meet our family therapists and explore in-person or telehealth options."
         button:
-          label: "Learn More"
+          label: "Explore Family Therapy"
           url: "/family-therapy"
       - title: "Parent Coaching and Family Consulting"
         image: "../../assets/images/rtc-parent-coaching-440x229.png"
@@ -167,7 +167,7 @@ sections:
       - title: "How do I get matched with the right therapist?"
         body: "Email us at [therapy@rtcbellevue.com](mailto:therapy@rtcbellevue.com) with a brief description of what you are looking for. Our team will review and match you with the provider whose expertise, availability, and approach best fit your needs. You can also browse individual therapist profiles on our Team page."
       - title: "Where are you located, and do you serve my area?"
-        body: "Our office is located at 14655 NE Bel-Red Road, Building F, Suite 203, Bellevue, WA 98007. We serve clients in-person from Bellevue, Redmond, Kirkland, Sammamish, Mercer Island, and surrounding areas. We also offer telehealth to clients anywhere in Washington State."
+        body: "Our office is located at 14655 NE Bel-Red Road, Building F, Suite 203, Bellevue, WA 98007. We serve clients in-person from Bellevue, Redmond, Kirkland, Sammamish, Mercer Island, Renton, Issaquah, and surrounding areas. We also offer telehealth to clients anywhere in Washington State."
   - theme: "light"
     heading: "Let’s Get Started."
     image: "../../assets/images/rtc-lets-get-started-desktop.jpg"
